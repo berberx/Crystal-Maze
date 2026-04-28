@@ -3,7 +3,6 @@ console.warn( "THREE.GLTFLoader: As part of the transition to ES6 Modules, the f
 THREE.GLTFLoader = ( function () {
 
 	function GLTFLoader( manager ) {
-
 		THREE.Loader.call( this, manager );
 
 		this.dracoLoader = null;
